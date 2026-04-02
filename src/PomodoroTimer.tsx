@@ -10,9 +10,8 @@ import {
   Divider,
   Row,
   Col,
-  theme,
-  ConfigProvider,
   Select,
+  Statistic,
 } from "antd";
 import {
   PlayCircleOutlined,
@@ -50,7 +49,6 @@ const MODES: Record<
 };
 
 export default function PomodoroTimer() {
-  const { token } = theme.useToken();
 
   const [workMinutes, setWorkMinutes] = useState(25);
   const [shortMinutes, setShortMinutes] = useState(5);
